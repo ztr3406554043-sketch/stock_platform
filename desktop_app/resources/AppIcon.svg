@@ -1,0 +1,95 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="160" y1="108" x2="896" y2="924" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#213146"/>
+      <stop offset="0.34" stop-color="#172232"/>
+      <stop offset="0.72" stop-color="#121B27"/>
+      <stop offset="1" stop-color="#0B1018"/>
+    </linearGradient>
+    <radialGradient id="bgGlowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 182) rotate(34.6) scale(446 344)">
+      <stop stop-color="#4AA8FF" stop-opacity="0.19"/>
+      <stop offset="0.5" stop-color="#4AA8FF" stop-opacity="0.055"/>
+      <stop offset="1" stop-color="#4AA8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(786 132) rotate(130) scale(300 242)">
+      <stop stop-color="#84B4FF" stop-opacity="0.08"/>
+      <stop offset="0.5" stop-color="#84B4FF" stop-opacity="0.022"/>
+      <stop offset="1" stop-color="#84B4FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panelGloss" x1="512" y1="72" x2="512" y2="322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0.24" stop-color="#FFFFFF" stop-opacity="0.018"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gearFill" x1="334" y1="286" x2="694" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F8FF"/>
+      <stop offset="1" stop-color="#E8F0FD"/>
+    </linearGradient>
+    <radialGradient id="gearHighlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(426 326) rotate(48) scale(376 304)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="0.48" stop-color="#FFFFFF" stop-opacity="0.038"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gearGlow" x="196" y="156" width="660" height="652" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect x="72" y="72" width="880" height="880" rx="222" fill="url(#bg)"/>
+  <rect x="72" y="72" width="880" height="880" rx="222" fill="url(#bgGlowLeft)"/>
+  <rect x="72" y="72" width="880" height="880" rx="222" fill="url(#bgGlowRight)"/>
+  <rect x="72" y="72" width="880" height="880" rx="222" fill="url(#panelGloss)"/>
+
+  <g filter="url(#gearGlow)" opacity="0.34">
+    <g transform="translate(432 596) rotate(22.5)">
+      <rect x="-27" y="-196" width="54" height="88" rx="17" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(45)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(90)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(135)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(180)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(225)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(270)" fill="#68B6FF" fill-opacity="0.16"/>
+      <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(315)" fill="#68B6FF" fill-opacity="0.16"/>
+      <circle r="148" fill="#68B6FF" fill-opacity="0.13"/>
+    </g>
+    <g transform="translate(654 410) rotate(-6)">
+      <rect x="-21" y="-138" width="42" height="68" rx="14" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(45)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(90)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(135)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(180)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(225)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(270)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(315)" fill="#7AC2FF" fill-opacity="0.16"/>
+      <circle r="106" fill="#7AC2FF" fill-opacity="0.13"/>
+    </g>
+  </g>
+
+  <g transform="translate(432 596) rotate(22.5)">
+    <rect x="-27" y="-196" width="54" height="88" rx="17" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(45)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(90)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(135)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(180)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(225)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(270)" fill="url(#gearFill)"/>
+    <rect x="-27" y="-196" width="54" height="88" rx="17" transform="rotate(315)" fill="url(#gearFill)"/>
+    <circle r="148" fill="url(#gearFill)"/>
+    <circle r="52" fill="#122032"/>
+  </g>
+
+  <g transform="translate(654 410) rotate(-6)">
+    <rect x="-21" y="-138" width="42" height="68" rx="14" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(45)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(90)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(135)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(180)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(225)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(270)" fill="url(#gearFill)"/>
+    <rect x="-21" y="-138" width="42" height="68" rx="14" transform="rotate(315)" fill="url(#gearFill)"/>
+    <circle r="106" fill="url(#gearFill)"/>
+    <circle r="35" fill="#122032"/>
+  </g>
+
+  <rect width="1024" height="1024" fill="url(#gearHighlight)" opacity="0.16"/>
+</svg>

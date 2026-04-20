@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PROJECT_ROOT="/Users/zhoutaoran/Desktop/stock_platform"
+VENV_PYTHON="${PROJECT_ROOT}/.venv/bin/python"
+OPENMP_DIR="${PROJECT_ROOT}/.venv/lib/python3.13/site-packages/sklearn/.dylibs"
+
+if [ ! -x "${VENV_PYTHON}" ]; then
+  echo "Missing Python executable: ${VENV_PYTHON}" >&2
+  exit 1
+fi
+
+if [ ! -d "${OPENMP_DIR}" ]; then
+  echo "Missing OpenMP runtime directory: ${OPENMP_DIR}" >&2
+  exit 1
+fi
+
+if [ -n "${DYLD_LIBRARY_PATH:-}" ]; then
+  export DYLD_LIBRARY_PATH="${OPENMP_DIR}:${DYLD_LIBRARY_PATH}"
+else
+  export DYLD_LIBRARY_PATH="${OPENMP_DIR}"
+fi
+
+exec "${VENV_PYTHON}" "$@"
